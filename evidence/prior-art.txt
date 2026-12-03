@@ -1,0 +1,16 @@
+PRIOR ART TESTING
+=================
+1. ls command:
+main.py
+README.md
+report.pdf
+
+2. find command:
+./sample-assignment/README.md
+./sample-assignment/main.py
+./sample-assignment/report.pdf
+
+3. file command:
+./sample-assignment/main.py:    empty
+./sample-assignment/README.md:  empty
+./sample-assignment/report.pdf: empty

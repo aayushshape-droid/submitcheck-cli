@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "submitcheck-cli"
+version = "1.0.0"
+description = "A beginner-friendly CLI to check assignment submission folders"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+submitcheck = "submitcheck:main"
+
+[tool.setuptools]
+py-modules = ["submitcheck"]

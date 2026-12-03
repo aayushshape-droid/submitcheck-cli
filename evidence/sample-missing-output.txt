@@ -1,0 +1,6 @@
+SubmitCheck Report
+------------------
+[OK] main.py
+[MISSING] missing.pdf
+------------------
+Result: NOT READY (1 missing)

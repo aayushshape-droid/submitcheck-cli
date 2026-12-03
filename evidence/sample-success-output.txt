@@ -1,0 +1,7 @@
+SubmitCheck Report
+------------------
+[OK] main.py
+[OK] report.pdf
+[OK] README.md
+------------------
+Result: READY TO SUBMIT
